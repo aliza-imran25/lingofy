@@ -1,0 +1,79 @@
+name: lingofy_app
+description: "A professional real-time language learning app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase (Latest 2025 Versions)
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.0
+
+  # State Management & UI
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  percent_indicator: ^4.2.3
+  intl: ^0.19.0
+
+  # Complex Features (Updated for Compatibility)
+  google_generative_ai: ^0.4.7   
+  http: ^1.1.0
+  speech_to_text: ^7.3.0         
+  google_mlkit_translation: ^0.12.0 
+  audioplayers: ^6.5.1  
+#  speech_to_text: 6.1.1
+  permission_handler: ^11.3.1        
+  flutter_markdown: ^0.7.7+1
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/Logo and tagline.png
+    - assets/images/onboarding1.png
+    - assets/images/onboarding2.png
+    - assets/images/onboarding3.png
+    - assets/images/onboarding4.png
+    - assets/images/ai.png
+    - assets/images/facebook.png
+    - assets/images/google.png
+    - assets/images/quiz.png
+    - assets/images/oops.png
+    - assets/images/reading.png
+    - assets/images/speaking.png
+    - assets/images/listening.png
+    - assets/images/writing.png
+    - assets/images/congratulations.png
+    - assets/images/excellent.png
+    - assets/images/task_book.png
+    - assets/images/alphabets.png
+    - assets/images/nature.png
+    - assets/images/fantasy.png
+    - assets/images/friends.png
+    - assets/images/numbers.png
+    - assets/images/science.png
+    - assets/images/tales.png
+    - assets/images/routine.png
+    - assets/images/sports.png
+    - assets/images/task_book.png
+
+
+fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "54464450212",
+    "project_id": "language-74b46",
+    "storage_bucket": "language-74b46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54464450212:android:722557c6a5a2632da66031",
+        "android_client_info": {
+          "package_name": "com.example.lingofy_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe1xUt1Mg6Bl-FMgm2bE7cwTvtIgMkyhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
