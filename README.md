@@ -1,16 +1,1 @@
-# lingofy_app
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Lingofy is an advanced, AI-driven language learning mobile application built with Flutter and Firebase. It features a real-time AI Tutor powered by Google Gemini, integrated speech-to-text capabilities for pronunciation practice, and a gamified experience including quizzes and global leaderboards. Designed for modern learners, Lingofy bridges the gap between passive study and active conversation. 
